@@ -74,7 +74,7 @@ This dashboard helps hospitals improve operational efficiency, enhance patient s
 ---
 
 ## 🔗 Project Link
-![Netflix Dashboard](https://raw.githubusercontent.com/username/repo-name/main/Screenshot%202026-03-12%20163056.png)
+![Netflix Dashboard](Screenshot%202026-03-17%20181231.png)
 
 ---
 
