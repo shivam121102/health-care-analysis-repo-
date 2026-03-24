@@ -74,7 +74,7 @@ This dashboard helps hospitals improve operational efficiency, enhance patient s
 ---
 
 ## 🔗 Project Link
-(Add your Power BI file / dashboard link here)
+[(Add your Power BI file / dashboard link here)](https://raw.githubusercontent.com/username/repo-name/main/Screenshot%202026-03-17%20181231.png)
 
 ---
 
